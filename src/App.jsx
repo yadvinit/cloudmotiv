@@ -9,6 +9,12 @@ export default function App() {
   const handleReferenceClick = (ref) => {
     if (ref === 3) {
       setHighlightText("Gain on sale of non-current assets");
+    }
+    else if(ref===2){
+      setHighlightText("EBITDA rise driven by higher revenue");
+    }
+    else if(ref===1){
+       setHighlightText("EBITDA increase USD 2.3 bn");
     } else {
       setHighlightText("");
     }

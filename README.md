@@ -4,7 +4,7 @@ This Project is  a small React + Vite application for viewing PDFs and interacti
 
 ## Idea to be Implemented
 
-- Display a PDF on the left and an analysis panel on the right.
+- Display a PDF on the left and an analysis panel on the right.(pdf stored in public folder)
 - Clicking a numbered item in the analysis panel highlights the corresponding text in the PDF and vice versa.
 
 ## Tech stack
